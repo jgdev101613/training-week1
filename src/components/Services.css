@@ -1,0 +1,64 @@
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem 2rem;
+}
+
+.services__card {
+  position: relative;
+  padding: 2.25rem 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, var(--surface), transparent);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease;
+}
+
+.services__card:hover {
+  transform: translateY(-4px);
+  border-color: var(--line-strong);
+}
+
+.services__card--offset {
+  margin-top: 2.5rem;
+}
+
+.services__icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-primary);
+  margin-bottom: 1.5rem;
+}
+
+.services__tag {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-dim);
+  margin-bottom: 0.6rem;
+}
+
+.services__card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.services__card p {
+  color: var(--muted);
+  font-size: 0.98rem;
+  max-width: 42ch;
+}
+
+@media (max-width: 860px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+  .services__card--offset {
+    margin-top: 0;
+  }
+}
